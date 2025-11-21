@@ -1,0 +1,5 @@
+{
+  "name": "Time Echo",
+  "description": "A 2D Roguelite 'Time Echo' game where you fight waves of data enemies, record your actions, and spawn time-clones to fight alongside you. Features modular weapon crafting.",
+  "requestFramePermissions": []
+}
